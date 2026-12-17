@@ -20,14 +20,19 @@
 }
 
 body {
-  margin: 0;
-  min-height: 100vh;
   background:
-    radial-gradient(ellipse at 50% 20%, #48102f 0%, #160b17 48%, #050407 100%);
-  color: white;
-  font-family: Arial, sans-serif;
-  padding: 35px 18px 55px;
-  overflow-x: hidden;
+    linear-gradient(rgba(12,4,12,.78), rgba(5,3,7,.88)),
+    url("logo.png") center center / 650px auto no-repeat fixed;
+  background-color: #080509;
+}
+
+.main-logo {
+  width: 260px;
+  max-width: 80%;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  object-fit: contain;
 }
 
 /* Single logo watermark */
@@ -249,11 +254,10 @@ body::before {
 <div class="container">
 
   <header class="header">
-    <h1>IKARDIO <span>GYM</span>®</h1>
-    <p>TRAIN HARD . STAY STRONG.</p>
-    <div class="line"></div>
-  </header>
-
+  <img src="logo.png" class="main-logo" alt="IKARDIO GYM">
+  <p>TRAIN HARD . STAY STRONG.</p>
+  <div class="line"></div>
+</header>
   <!-- SHARED SOCIAL LINKS -->
   <div class="socials">
 
